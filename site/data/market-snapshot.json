@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-04T06:50:22.966Z",
+  "generatedAt": "2026-12-04T16:56:41.233Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -1505,36 +1505,32 @@
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
-      "value": 3647.080078,
-      "observedAt": "2026-12-04T06:50:14Z",
+      "value": 3765.48999,
+      "observedAt": "2026-12-04T16:56:15Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
-      "value": 43.444,
-      "observedAt": "2026-12-04T06:50:13Z",
+      "value": 46.289001,
+      "observedAt": "2026-12-04T16:56:14Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 51596.19,
-      "observedAt": "2026-12-04T06:50:22.799625670Z",
+      "value": 50714.68,
+      "observedAt": "2026-12-04T16:56:41.269896957Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
     },
     "VIX": {
-      "value": 18.38,
-      "observedAt": "2026-12-02",
+      "value": 18.46,
+      "observedAt": "2026-12-03",
       "provider": "FRED / VIXCLS",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-30",
-          "value": 17.09
-        },
         {
           "date": "2026-07-31",
           "value": 15.99
@@ -1890,9 +1886,13 @@
         {
           "date": "2026-12-02",
           "value": 18.38
+        },
+        {
+          "date": "2026-12-03",
+          "value": 18.46
         }
       ],
-      "changePercent": -4.5690550363447695,
+      "changePercent": 0.43525571273123964,
       "source": "https://fred.stlouisfed.org/series/VIXCLS"
     }
   },
