@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-04T16:56:41.233Z",
+  "generatedAt": "2026-12-05T00:54:32.257Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -25,15 +25,11 @@
       "notice": "Index redistribution not enabled in free public mode. Open linked original source."
     },
     "US10Y": {
-      "value": 5.07,
-      "observedAt": "2026-12-02",
+      "value": 5.08,
+      "observedAt": "2026-12-03",
       "provider": "FRED / DGS10",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-24",
-          "value": 4.69
-        },
         {
           "date": "2026-07-27",
           "value": 4.65
@@ -389,21 +385,21 @@
         {
           "date": "2026-12-02",
           "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
         }
       ],
-      "changePercent": 0.19762845849803706,
+      "changePercent": 0.1972386587771161,
       "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "US30Y": {
       "value": 5.42,
-      "observedAt": "2026-12-02",
+      "observedAt": "2026-12-03",
       "provider": "FRED / DGS30",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-24",
-          "value": 5.16
-        },
         {
           "date": "2026-07-27",
           "value": 5.12
@@ -759,9 +755,13 @@
         {
           "date": "2026-12-02",
           "value": 5.42
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.42
         }
       ],
-      "changePercent": 0.1848428835489794,
+      "changePercent": 0,
       "source": "https://fred.stlouisfed.org/series/DGS30"
     },
     "BRENT": {
@@ -1505,22 +1505,22 @@
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
-      "value": 3765.48999,
-      "observedAt": "2026-12-04T16:56:15Z",
+      "value": 3795.149902,
+      "observedAt": "2026-12-05T00:54:15Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
-      "value": 46.289001,
-      "observedAt": "2026-12-04T16:56:14Z",
+      "value": 46.3535,
+      "observedAt": "2026-12-05T00:54:15Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 50714.68,
-      "observedAt": "2026-12-04T16:56:41.269896957Z",
+      "value": 44417.51,
+      "observedAt": "2026-12-05T00:54:32.569402814Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
