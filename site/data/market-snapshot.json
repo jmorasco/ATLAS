@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-08T04:59:27.716Z",
+  "generatedAt": "2026-12-08T18:12:53.673Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -1505,36 +1505,32 @@
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
-      "value": 3770.689941,
-      "observedAt": "2026-12-08T04:59:24Z",
+      "value": 3769.909912,
+      "observedAt": "2026-12-08T18:12:25Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
-      "value": 45.7355,
-      "observedAt": "2026-12-08T04:59:23Z",
+      "value": 45.181,
+      "observedAt": "2026-12-08T18:12:24Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 47318.48,
-      "observedAt": "2026-12-08T04:59:27.605375282Z",
+      "value": 47599.96,
+      "observedAt": "2026-12-08T18:12:53.283373571Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
     },
     "VIX": {
-      "value": 21.67,
-      "observedAt": "2026-12-04",
+      "value": 23.26,
+      "observedAt": "2026-12-07",
       "provider": "FRED / VIXCLS",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-08-03",
-          "value": 15.86
-        },
         {
           "date": "2026-08-04",
           "value": 16.5
@@ -1869,19 +1865,19 @@
         },
         {
           "date": "2026-11-27",
-          "value": 23.81
+          "value": 23.76
         },
         {
           "date": "2026-11-30",
-          "value": 21.96
+          "value": 21.85
         },
         {
           "date": "2026-12-01",
-          "value": 19.26
+          "value": 19.08
         },
         {
           "date": "2026-12-02",
-          "value": 18.38
+          "value": 18.21
         },
         {
           "date": "2026-12-03",
@@ -1890,9 +1886,13 @@
         {
           "date": "2026-12-04",
           "value": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23.26
         }
       ],
-      "changePercent": 17.388949079089926,
+      "changePercent": 7.337332718043377,
       "source": "https://fred.stlouisfed.org/series/VIXCLS"
     }
   },
