@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-08T18:12:53.673Z",
+  "generatedAt": "2026-12-09T03:43:19.419Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -26,14 +26,10 @@
     },
     "US10Y": {
       "value": 5.01,
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-07",
       "provider": "FRED / DGS10",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-28",
-          "value": 4.61
-        },
         {
           "date": "2026-07-29",
           "value": 4.67
@@ -389,21 +385,21 @@
         {
           "date": "2026-12-04",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.01
         }
       ],
-      "changePercent": -1.3779527559055174,
+      "changePercent": 0,
       "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "US30Y": {
       "value": 5.37,
-      "observedAt": "2026-12-04",
+      "observedAt": "2026-12-07",
       "provider": "FRED / DGS30",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-28",
-          "value": 5.09
-        },
         {
           "date": "2026-07-29",
           "value": 5.2
@@ -759,9 +755,13 @@
         {
           "date": "2026-12-04",
           "value": 5.37
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.37
         }
       ],
-      "changePercent": -0.9225092250922476,
+      "changePercent": 0,
       "source": "https://fred.stlouisfed.org/series/DGS30"
     },
     "BRENT": {
@@ -1505,22 +1505,22 @@
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
-      "value": 3769.909912,
-      "observedAt": "2026-12-08T18:12:25Z",
+      "value": 3774.5,
+      "observedAt": "2026-12-09T03:42:56Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
-      "value": 45.181,
-      "observedAt": "2026-12-08T18:12:24Z",
+      "value": 45.3125,
+      "observedAt": "2026-12-09T03:42:55Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 47599.96,
-      "observedAt": "2026-12-08T18:12:53.283373571Z",
+      "value": 47151.92,
+      "observedAt": "2026-12-09T03:43:19.191820823Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
