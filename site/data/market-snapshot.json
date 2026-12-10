@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-09T17:53:03.790Z",
+  "generatedAt": "2026-12-10T07:36:03.630Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -26,14 +26,10 @@
     },
     "US10Y": {
       "value": 5.01,
-      "observedAt": "2026-12-07",
+      "observedAt": "2026-12-08",
       "provider": "FRED / DGS10",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-29",
-          "value": 4.67
-        },
         {
           "date": "2026-07-30",
           "value": 4.68
@@ -389,21 +385,21 @@
         {
           "date": "2026-12-07",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.01
         }
       ],
       "changePercent": 0,
       "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "US30Y": {
-      "value": 5.37,
-      "observedAt": "2026-12-07",
+      "value": 5.38,
+      "observedAt": "2026-12-08",
       "provider": "FRED / DGS30",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-29",
-          "value": 5.2
-        },
         {
           "date": "2026-07-30",
           "value": 5.21
@@ -759,37 +755,21 @@
         {
           "date": "2026-12-07",
           "value": 5.37
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.38
         }
       ],
-      "changePercent": 0,
+      "changePercent": 0.18621973929236102,
       "source": "https://fred.stlouisfed.org/series/DGS30"
     },
     "BRENT": {
-      "value": 98.28,
-      "observedAt": "2026-12-01",
+      "value": 101.36,
+      "observedAt": "2026-12-08",
       "provider": "FRED / DCOILBRENTEU",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-28",
-          "value": 85.51
-        },
-        {
-          "date": "2026-07-29",
-          "value": 91.95
-        },
-        {
-          "date": "2026-07-30",
-          "value": 91.91
-        },
-        {
-          "date": "2026-07-31",
-          "value": 96.95
-        },
-        {
-          "date": "2026-08-03",
-          "value": 88.9
-        },
         {
           "date": "2026-08-04",
           "value": 86.47
@@ -1129,37 +1109,37 @@
         {
           "date": "2026-12-01",
           "value": 98.28
+        },
+        {
+          "date": "2026-12-02",
+          "value": 101.81
+        },
+        {
+          "date": "2026-12-03",
+          "value": 99.52
+        },
+        {
+          "date": "2026-12-04",
+          "value": 96.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 95.19
+        },
+        {
+          "date": "2026-12-08",
+          "value": 101.36
         }
       ],
-      "changePercent": -0.8574599011399117,
+      "changePercent": 6.4817732955142375,
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
     },
     "WTI": {
-      "value": 86.72,
-      "observedAt": "2026-12-01",
+      "value": 84.21,
+      "observedAt": "2026-12-08",
       "provider": "FRED / DCOILWTICO",
       "quality": "official-daily",
       "history": [
-        {
-          "date": "2026-07-27",
-          "value": 84.25
-        },
-        {
-          "date": "2026-07-28",
-          "value": 80.91
-        },
-        {
-          "date": "2026-07-29",
-          "value": 86.08
-        },
-        {
-          "date": "2026-07-30",
-          "value": 85.15
-        },
-        {
-          "date": "2026-07-31",
-          "value": 86.16
-        },
         {
           "date": "2026-08-03",
           "value": 81.96
@@ -1499,28 +1479,50 @@
         {
           "date": "2026-12-01",
           "value": 86.72
+        },
+        {
+          "date": "2026-12-02",
+          "value": 87.39
+        },
+        {
+          "date": "2026-12-03",
+          "value": 84.71
+        },
+        {
+          "date": "2026-12-04",
+          "value": 85.15
+        },
+        {
+          "date": "2026-12-07",
+          "value": 83.58
+        },
+        {
+          "date": "2026-12-08",
+          "value": 84.21
         }
       ],
-      "changePercent": 4.772260480850553,
+      "changePercent": 0.7537688442211001,
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
       "value": 3785.699951,
       "observedAt": "2026-12-09T17:52:36Z",
       "provider": "gold-api.com · XAU/USD",
-      "quality": "spot",
-      "source": "https://gold-api.com/"
+      "quality": "stale",
+      "source": "https://gold-api.com/",
+      "notice": "Current refresh unsuccessful. Last verified observation retained."
     },
     "SILVER": {
       "value": 45.922001,
       "observedAt": "2026-12-09T17:52:35Z",
       "provider": "gold-api.com · XAG/USD",
-      "quality": "spot",
-      "source": "https://gold-api.com/"
+      "quality": "stale",
+      "source": "https://gold-api.com/",
+      "notice": "Current refresh unsuccessful. Last verified observation retained."
     },
     "BTCUSD": {
-      "value": 50778.32,
-      "observedAt": "2026-12-09T17:53:02.791234100Z",
+      "value": 48530.63,
+      "observedAt": "2026-12-10T07:36:03.716719460Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
@@ -1901,6 +1903,9 @@
     "available": 8,
     "total": 11
   },
-  "failures": {},
+  "failures": {
+    "GOLD": "HTTP 404",
+    "SILVER": "HTTP 404"
+  },
   "policy": "No simulated values. Publicly restricted index values omitted. Provider timestamps and stale status retained."
 }
