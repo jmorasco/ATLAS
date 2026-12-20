@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-20T12:03:41.702Z",
+  "generatedAt": "2026-12-20T17:16:25.755Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -28,7 +28,7 @@
       "value": 4.99,
       "observedAt": "2026-12-17",
       "provider": "FRED / DGS10",
-      "quality": "stale",
+      "quality": "official-daily",
       "history": [
         {
           "date": "2026-08-10",
@@ -392,14 +392,13 @@
         }
       ],
       "changePercent": 1.8367346938775482,
-      "source": "https://fred.stlouisfed.org/series/DGS10",
-      "notice": "Current refresh unsuccessful. Last verified observation retained."
+      "source": "https://fred.stlouisfed.org/series/DGS10"
     },
     "US30Y": {
       "value": 5.38,
       "observedAt": "2026-12-17",
       "provider": "FRED / DGS30",
-      "quality": "official-daily",
+      "quality": "stale",
       "history": [
         {
           "date": "2026-08-10",
@@ -763,7 +762,8 @@
         }
       ],
       "changePercent": 1.5094339622641524,
-      "source": "https://fred.stlouisfed.org/series/DGS30"
+      "source": "https://fred.stlouisfed.org/series/DGS30",
+      "notice": "Current refresh unsuccessful. Last verified observation retained."
     },
     "BRENT": {
       "value": 83.33,
@@ -1140,7 +1140,7 @@
       "value": 77.73,
       "observedAt": "2026-12-15",
       "provider": "FRED / DCOILWTICO",
-      "quality": "stale",
+      "quality": "official-daily",
       "history": [
         {
           "date": "2026-08-10",
@@ -1504,26 +1504,25 @@
         }
       ],
       "changePercent": -1.8436671296880842,
-      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "notice": "Current refresh unsuccessful. Last verified observation retained."
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
       "value": 3657.75,
-      "observedAt": "2026-12-20T12:03:31Z",
+      "observedAt": "2026-12-20T17:16:02Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
       "value": 42.906502,
-      "observedAt": "2026-12-20T12:03:30Z",
+      "observedAt": "2026-12-20T17:16:01Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 46446.96,
-      "observedAt": "2026-12-20T12:03:41.603769383Z",
+      "value": 46766.95,
+      "observedAt": "2026-12-20T17:16:26.672703669Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
@@ -1532,7 +1531,7 @@
       "value": 20.38,
       "observedAt": "2026-12-17",
       "provider": "FRED / VIXCLS",
-      "quality": "official-daily",
+      "quality": "stale",
       "history": [
         {
           "date": "2026-08-14",
@@ -1896,7 +1895,8 @@
         }
       ],
       "changePercent": -14.261674379469921,
-      "source": "https://fred.stlouisfed.org/series/VIXCLS"
+      "source": "https://fred.stlouisfed.org/series/VIXCLS",
+      "notice": "Current refresh unsuccessful. Last verified observation retained."
     }
   },
   "treasury": null,
@@ -1905,9 +1905,9 @@
     "total": 11
   },
   "failures": {
-    "US10Y": "HTTP 403",
+    "US30Y": "HTTP 403",
     "BRENT": "HTTP 403",
-    "WTI": "HTTP 403"
+    "VIX": "HTTP 403"
   },
   "policy": "No simulated values. Publicly restricted index values omitted. Provider timestamps and stale status retained."
 }
