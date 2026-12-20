@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-20T17:16:25.755Z",
+  "generatedAt": "2026-12-20T21:30:33.705Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -398,7 +398,7 @@
       "value": 5.38,
       "observedAt": "2026-12-17",
       "provider": "FRED / DGS30",
-      "quality": "stale",
+      "quality": "official-daily",
       "history": [
         {
           "date": "2026-08-10",
@@ -762,8 +762,7 @@
         }
       ],
       "changePercent": 1.5094339622641524,
-      "source": "https://fred.stlouisfed.org/series/DGS30",
-      "notice": "Current refresh unsuccessful. Last verified observation retained."
+      "source": "https://fred.stlouisfed.org/series/DGS30"
     },
     "BRENT": {
       "value": 83.33,
@@ -1140,7 +1139,7 @@
       "value": 77.73,
       "observedAt": "2026-12-15",
       "provider": "FRED / DCOILWTICO",
-      "quality": "official-daily",
+      "quality": "stale",
       "history": [
         {
           "date": "2026-08-10",
@@ -1504,25 +1503,26 @@
         }
       ],
       "changePercent": -1.8436671296880842,
-      "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "notice": "Current refresh unsuccessful. Last verified observation retained."
     },
     "GOLD": {
       "value": 3657.75,
-      "observedAt": "2026-12-20T17:16:02Z",
+      "observedAt": "2026-12-20T21:30:32Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
       "value": 42.906502,
-      "observedAt": "2026-12-20T17:16:01Z",
+      "observedAt": "2026-12-20T21:30:31Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 46766.95,
-      "observedAt": "2026-12-20T17:16:26.672703669Z",
+      "value": 46616.59,
+      "observedAt": "2026-12-20T21:30:33.671107263Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
@@ -1531,7 +1531,7 @@
       "value": 20.38,
       "observedAt": "2026-12-17",
       "provider": "FRED / VIXCLS",
-      "quality": "stale",
+      "quality": "official-daily",
       "history": [
         {
           "date": "2026-08-14",
@@ -1895,8 +1895,7 @@
         }
       ],
       "changePercent": -14.261674379469921,
-      "source": "https://fred.stlouisfed.org/series/VIXCLS",
-      "notice": "Current refresh unsuccessful. Last verified observation retained."
+      "source": "https://fred.stlouisfed.org/series/VIXCLS"
     }
   },
   "treasury": null,
@@ -1905,9 +1904,8 @@
     "total": 11
   },
   "failures": {
-    "US30Y": "HTTP 403",
     "BRENT": "HTTP 403",
-    "VIX": "HTTP 403"
+    "WTI": "HTTP 403"
   },
   "policy": "No simulated values. Publicly restricted index values omitted. Provider timestamps and stale status retained."
 }
