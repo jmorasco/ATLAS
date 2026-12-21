@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-21T08:49:06.751Z",
+  "generatedAt": "2026-12-21T19:48:06.502Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -1507,22 +1507,22 @@
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
-      "value": 3643.699951,
-      "observedAt": "2026-12-21T08:49:03Z",
+      "value": 3617.340088,
+      "observedAt": "2026-12-21T19:48:05Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
-      "value": 42.715,
-      "observedAt": "2026-12-21T08:49:02Z",
+      "value": 42.078999,
+      "observedAt": "2026-12-21T19:48:04Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 45559.16,
-      "observedAt": "2026-12-21T08:49:06.347246351Z",
+      "value": 44819.83,
+      "observedAt": "2026-12-21T19:48:05.884703665Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
