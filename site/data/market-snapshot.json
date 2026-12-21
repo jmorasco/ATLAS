@@ -1,7 +1,7 @@
 {
   "version": "4.1",
   "mode": "public-static",
-  "generatedAt": "2026-12-20T21:30:33.705Z",
+  "generatedAt": "2026-12-21T01:13:53.216Z",
   "quotes": {
     "DJIA": {
       "value": null,
@@ -1139,7 +1139,7 @@
       "value": 77.73,
       "observedAt": "2026-12-15",
       "provider": "FRED / DCOILWTICO",
-      "quality": "stale",
+      "quality": "official-daily",
       "history": [
         {
           "date": "2026-08-10",
@@ -1503,26 +1503,25 @@
         }
       ],
       "changePercent": -1.8436671296880842,
-      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "notice": "Current refresh unsuccessful. Last verified observation retained."
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "GOLD": {
-      "value": 3657.75,
-      "observedAt": "2026-12-20T21:30:32Z",
+      "value": 3672.389893,
+      "observedAt": "2026-12-21T01:13:32Z",
       "provider": "gold-api.com · XAU/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "SILVER": {
-      "value": 42.906502,
-      "observedAt": "2026-12-20T21:30:31Z",
+      "value": 43.5275,
+      "observedAt": "2026-12-21T01:13:32Z",
       "provider": "gold-api.com · XAG/USD",
       "quality": "spot",
       "source": "https://gold-api.com/"
     },
     "BTCUSD": {
-      "value": 46616.59,
-      "observedAt": "2026-12-20T21:30:33.671107263Z",
+      "value": 45861.4,
+      "observedAt": "2026-12-21T01:13:54.496769882Z",
       "provider": "Coinbase Exchange BTC-USD",
       "quality": "exchange-spot",
       "source": "https://exchange.coinbase.com/trade/BTC-USD"
@@ -1531,7 +1530,7 @@
       "value": 20.38,
       "observedAt": "2026-12-17",
       "provider": "FRED / VIXCLS",
-      "quality": "official-daily",
+      "quality": "stale",
       "history": [
         {
           "date": "2026-08-14",
@@ -1895,7 +1894,8 @@
         }
       ],
       "changePercent": -14.261674379469921,
-      "source": "https://fred.stlouisfed.org/series/VIXCLS"
+      "source": "https://fred.stlouisfed.org/series/VIXCLS",
+      "notice": "Current refresh unsuccessful. Last verified observation retained."
     }
   },
   "treasury": null,
@@ -1905,7 +1905,7 @@
   },
   "failures": {
     "BRENT": "HTTP 403",
-    "WTI": "HTTP 403"
+    "VIX": "HTTP 403"
   },
   "policy": "No simulated values. Publicly restricted index values omitted. Provider timestamps and stale status retained."
 }
